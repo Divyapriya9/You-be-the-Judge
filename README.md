@@ -13,3 +13,4 @@ Open http://localhost:8000 (double-clicking index.html will not work, because th
 
 ## Add a case
 Copy `data/case-001.json`, change the content, and point `fetch(...)` in `js/main.js` at it.
+https://mitathalcatalogue.omeka.net/
